@@ -21,12 +21,12 @@ Installation:
   
 Removal:  
 *  PreRm:  
-    > Configure ramdirs to "", make sure all .backup dirs are deleted (by calling dirtoshmConfig "")  
+> Configure ramdirs to "", make sure all .backup dirs are deleted (by calling dirtoshmConfig "")  
 >     Stop Service  
 *  Remove files but:  
-    > /etc/dirtoshmConfig/ramdirs  
+> /etc/dirtoshmConfig/ramdirs  
 *  PostRm:  
- >    if Purging: Remove /etc/dirtoshmConfig  
+>    if Purging: Remove /etc/dirtoshmConfig  
 >     Update rc.d service & Reload systemctl deamon  
 
 Update/Reinstallation:  
