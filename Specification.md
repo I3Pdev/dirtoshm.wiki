@@ -1,4 +1,4 @@
-dirtoshmConfig:  
+**dirtoshmConfig:**  
   * This is the user interface. It should interact with the user and offer --help  
 *   Ensure root  
 *   Stop service  
@@ -11,7 +11,7 @@ dirtoshmConfig:
 *   Update rc.d service & Reload systemctl deamon  
 *   Start service  
   
-Installation:  
+**Installation:**  
 *   Deploy:  
 > /etc/init.d/dirtoshm  
 >     /usr/bin/dirtoshmConfig  
@@ -19,17 +19,16 @@ Installation:
 >     /usr/bin/toDisk  
 >     /usr/share/applications/dirtoshmConfig.desktop  
   
-Removal:  
+**Removal:**  
 *  PreRm:  
 > Configure ramdirs to "", make sure all .backup dirs are deleted (by calling dirtoshmConfig "")  
 >     Stop Service  
-*  Remove files but:  
-> /etc/dirtoshmConfig/ramdirs  
+*  Remove all files but /etc/dirtoshmConfig/ramdirs  
 *  PostRm:  
 >    if Purging: Remove /etc/dirtoshmConfig  
 >     Update rc.d service & Reload systemctl deamon  
 
-Update/Reinstallation:  
+**Update/Reinstallation:**  
 *  PreRm:  
 >    Stop Service  
 *  Deploy:  
