@@ -13,7 +13,7 @@ dirtoshmConfig:
   
 Installation:  
 *   Deploy:  
-    > /etc/init.d/dirtoshm  
+> /etc/init.d/dirtoshm  
 >     /usr/bin/dirtoshmConfig  
 >     /usr/bin/toRAM  
 >     /usr/bin/toDisk  
