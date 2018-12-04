@@ -1,5 +1,5 @@
 **dirtoshmConfig:**  
-  * This is the user interface. It should interact with the user and offer --help  
+This is the user interface. It should interact with the user and offer --help  
 *   Ensure root  
 *   Stop service  
 *   Read new ramdirs if not argument  
